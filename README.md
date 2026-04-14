@@ -53,7 +53,7 @@ edubot/
 
 ### 1. Clone atau Download
 ```bash
-git clone https://github.com/username/edubot.git
+git clone https://github.com/gitaantonia/EduBot---Teman-Belajar.git
 cd edubot
 ```
 
